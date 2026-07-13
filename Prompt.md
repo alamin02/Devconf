@@ -19,17 +19,17 @@ Requirements:
 
 Design Structure:
 
-<section class="conference-essentials">
+<!-- <section class="conference-essentials">
     <div class="container">
         <div class="essentials-wrapper">
 
-            <!-- Sponsors Section -->
+            Sponsors Section
 
-            <!-- FAQ Section -->
+            FAQ Section
 
-        </div>
+         </div>
     </div>
-</section>
+</section> -->
 
 The entire Sponsors section and FAQ section must be placed inside ONE parent div named ".essentials-wrapper".
 
