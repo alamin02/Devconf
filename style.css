@@ -9,7 +9,7 @@
 
 header {
     background-color: #FFFFFF;
-   
+
 }
 
 img {
@@ -35,7 +35,7 @@ img {
     cursor: pointer;
 }
 
-.outline-btn{
+.outline-btn {
     width: 304.66px;
     height: 45px;
     margin-top: 11px;
@@ -45,7 +45,7 @@ img {
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
-    cursor: pointer;  
+    cursor: pointer;
 }
 
 nav {
@@ -63,38 +63,39 @@ nav {
     gap: 12px;
 }
 
-.logo img{
+.logo img {
     width: 40px;
     height: auto;
 }
 
-.logo-text h2{
+.logo-text h2 {
     font-size: 24px;
     font-weight: 700;
 }
 
-.logo-text span{
+.logo-text span {
     display: block;
     font-size: 14px;
     font-weight: 700;
     color: #0D1B2A;
 }
 
- nav ul{
+nav ul {
     display: flex;
     gap: 25px;
     align-items: center;
     list-style: none;
 }
- nav ul li a {
+
+nav ul li a {
     text-decoration: none;
     color: #575757;
 }
 
 
-                /* hero section  */
+/* hero section  */
 
-.hero{
+.hero {
     width: 100%;
     height: 786px;
     background-image: url("./images/banner.jpg");
@@ -106,7 +107,7 @@ nav {
     align-items: center;
 }
 
-.overlay{
+.overlay {
     position: absolute;
     top: 0;
     right: 0;
@@ -115,7 +116,7 @@ nav {
     background-color: rgba(0, 0, 0, 0.45);
 }
 
-.hero-content{
+.hero-content {
     width: 90%;
     max-width: 850px;
     position: relative;
@@ -125,7 +126,7 @@ nav {
     text-align: center;
 }
 
-.hero-content h1{
+.hero-content h1 {
     font-size: 72px;
     font-weight: 800;
     color: #FFFFFF;
@@ -133,11 +134,11 @@ nav {
     margin-bottom: 24px;
 }
 
-.hero-content em{
+.hero-content em {
     font-style: italic;
 }
 
-.hero-content p{
+.hero-content p {
     font-size: 24px;
     color: #E5E7EB;
     line-height: 1.5;
@@ -145,21 +146,21 @@ nav {
     margin-bottom: 120px;
 }
 
-.hero-content .common-btn{
+.hero-content .common-btn {
     width: 188px;
     height: 65px;
     margin-top: 120px;
 }
 
 
-            /* speakers section  */
+/* speakers section  */
 
 
-.speakers{
+.speakers {
     padding: 60px 80px;
 }
 
-.speakers h2{
+.speakers h2 {
     font-size: 56px;
     font-weight: 700;
     color: #000102;
@@ -170,40 +171,42 @@ nav {
 
 
 
-.speaker-parent{
+.speaker-parent {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 32px;
-} 
-.speaker-card{
+}
+
+.speaker-card {
     width: 100%;
     height: 460px;
     border: 1px solid #E5E7EB;
     border-radius: 12px;
-} 
-.speaker-card img{
+}
+
+.speaker-card img {
     width: 100%;
     height: 325px;
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
-    
+
 
 }
 
-.speaker-content{
+.speaker-content {
     display: flex;
     flex-direction: column;
     padding: 24px;
 }
 
-.speaker-content h6{
+.speaker-content h6 {
     font-size: 12px;
     font-weight: 600;
     color: #2563EB;
     margin-bottom: 8px;
 }
 
-.speaker-content h3{
+.speaker-content h3 {
     font-size: 20px;
     line-height: 27.5px;
     letter-spacing: 0;
@@ -212,7 +215,7 @@ nav {
     margin-bottom: 8px;
 }
 
-.speaker-content p{
+.speaker-content p {
     font-size: 14px;
     font-weight: 400;
     color: #575757;
@@ -220,24 +223,24 @@ nav {
 }
 
 
-        /* pricing section start  */
+/* pricing section start  */
 
 
 
-.pricing{
+.pricing {
     padding: 60px 80px;
 }
 
-.pricing-title{
+.pricing-title {
     font-size: 48px;
     font-weight: 700;
     line-height: 60px;
     color: #0D1B2A;
     text-align: center;
-    
+
 }
 
-.subtitle{
+.subtitle {
     font-size: 16px;
     font-weight: 400;
     color: #575757;
@@ -245,12 +248,13 @@ nav {
     text-align: center;
     margin-bottom: 56px;
 }
-.pricing-parent{
+
+.pricing-parent {
     display: flex;
     justify-content: space-between;
 }
 
-.pricing-card{
+.pricing-card {
     display: flex;
     flex-direction: column;
     width: 370.66px;
@@ -260,26 +264,26 @@ nav {
     padding: 32px;
 }
 
-.pricing-header{
+.pricing-header {
     display: flex;
     flex-direction: column;
     gap: 4px;
 }
 
-.pricing-header h6{
+.pricing-header h6 {
     font-size: 13px;
     font-weight: 600;
     color: #888888;
 }
 
-.pricing-header h2{
+.pricing-header h2 {
     font-size: 44px;
     font-weight: 700;
     color: #0D1B2A;
     line-height: 44px;
 }
 
-.pricing-header p{
+.pricing-header p {
     font-size: 13px;
     font-weight: 400;
     color: #888888;
@@ -287,136 +291,189 @@ nav {
 
 }
 
-hr{
+hr {
     margin: 20px 0;
 }
-.feature-list ul{
+
+.feature-list ul {
     list-style: disc;
     padding-left: 20px;
     display: block;
 }
 
-.feature-list li{
+.feature-list li {
     font-size: 14px;
     font-weight: 400;
     color: #333333;
     line-height: 21px;
     margin-bottom: 10px;
 }
-.feature-list{
+
+.feature-list {
     flex: 1;
 }
 
-.feature-list li::marker{
+.feature-list li::marker {
     color: #93C5FD;
 }
-.featured-card{
+
+.featured-card {
     background-color: #0D1B2A;
 }
-.featured-card h6{
+
+.featured-card h6 {
     color: #93C5FD;
 }
 
-.featured-card h2{
+.featured-card h2 {
     color: #FFFFFF;
 }
-.featured-card p{
-    color: rgba(255,255,255,0.5);
-}
-.featured-card hr{
-    border: 1px solid rgba(255,255,255,0.1);
+
+.featured-card p {
+    color: rgba(255, 255, 255, 0.5);
 }
 
-.featured-card li{
-    color: rgba(255,255,255,0.8);
+.featured-card hr {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.featured-card li {
+    color: rgba(255, 255, 255, 0.8);
 }
 
 
 
-        /* Ai Section  */
+/* Ai Section  */
 
 /* Conference Essentials */
 
-.conference-essentials{
-    padding:60px 0;
-    background:#fff;
+.conference-essentials {
+    padding: 60px 0;
+    background: #fff;
 }
 
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:0 auto;
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 /* One Parent Div */
 
-.essentials-wrapper{
-    display:flex;
-    flex-direction:column;
-    gap:70px;
+.essentials-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
 }
 
 /* Heading */
 
-.section-title{
-    text-align:center;
-    margin-bottom:40px;
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-.section-title h2{
-    font-size:40px;
-    color:#0D1B2A;
-    margin-bottom:10px;
+.section-title h2 {
+    font-size: 40px;
+    color: #0D1B2A;
+    margin-bottom: 10px;
 }
 
-.section-title p{
-    color:#575757;
-    font-size:18px;
+.section-title p {
+    color: #575757;
+    font-size: 18px;
 }
 
 /* Sponsors */
 
-.sponsors-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:25px;
+.sponsors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
 }
 
-.sponsor-card{
-    height:140px;
-    border:1px solid #E5E7EB;
-    border-radius:12px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+.sponsor-card {
+    height: 140px;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.sponsor-card img{
-    width:120px;
-    height:auto;
+.sponsor-card img {
+    width: 120px;
+    height: auto;
 }
 
 /* FAQ */
 
-.faq-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:25px;
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
-.faq-card{
-    border:1px solid #E5E7EB;
-    border-radius:12px;
-    padding:25px;
+.faq-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 25px;
 }
 
-.faq-card h3{
-    color:#2563EB;
-    margin-bottom:12px;
-    font-size:22px;
+.faq-card h3 {
+    color: #2563EB;
+    margin-bottom: 12px;
+    font-size: 22px;
 }
 
-.faq-card p{
-    color:#575757;
-    line-height:1.7;
+.faq-card p {
+    color: #575757;
+    line-height: 1.7;
+}
+
+/* footer part  */
+
+footer {
+    background: #0D1B2A;
+    padding: 35px 0 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo img {
+    width: 90px;
+    height: auto;
+    display: block;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.social img {
+    width: 16px;
+    height: auto;
+    display: block;
+}
+
+footer hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, .2);
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 1.5;
 }

@@ -19,7 +19,7 @@ Requirements:
 
 Design Structure:
 
-<!-- <section class="conference-essentials">
+<section class="conference-essentials">
     <div class="container">
         <div class="essentials-wrapper">
 
@@ -29,7 +29,7 @@ Design Structure:
 
          </div>
     </div>
-</section> -->
+</section>
 
 The entire Sponsors section and FAQ section must be placed inside ONE parent div named ".essentials-wrapper".
 
